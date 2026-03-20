@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /profile
+Disallow: /order/checkout
+
+Sitemap: https://annacollections.co.tz/sitemap.xml

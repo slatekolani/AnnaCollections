@@ -1,0 +1,13 @@
+{
+  "name": "Anna Collections",
+  "short_name": "AnnaCollections",
+  "description": "Luxury fashion brand from Dar es Salaam, Tanzania. Bridal couture, ready-to-wear and kids event dresses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1C0A00",
+  "theme_color": "#1C0A00",
+  "icons": [
+    { "src": "/favicons/favicon-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicons/favicon-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
